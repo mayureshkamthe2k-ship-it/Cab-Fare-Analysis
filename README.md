@@ -77,7 +77,7 @@ Power BI Desktop · DAX · Data Modelling · Data Visualization · KPI Design
 ## Files
 - `Cab_Fare_Analysis.pbit`: the Power BI template
 - `UrbanCabFare.csv`: the dataset
-- `dashboard.png`: a screenshot of the dashboard (add this)
+- `dashboard.png`:screenshot (https://github.com/mayureshkamthe2k-ship-it/Cab-Fare-Analysis/blob/main/Screenshot%202026-12-12%20201221.png).
 
 ## Author
 **Mayuresh Kamthe**: aspiring Data Analyst
